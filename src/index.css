@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* KMRL Document Express Design System */
+@layer base {
+  :root {
+    /* Metro-inspired color palette */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 15%;
+    
+    /* KMRL Brand Colors */
+    --metro-blue: 217 91% 45%;
+    --metro-blue-light: 217 91% 55%;
+    --metro-green: 142 76% 36%;
+    --metro-green-light: 142 76% 46%;
+    
+    /* Government Grade Professional */
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 217 91% 40%;
+    
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-hover: 142 76% 31%;
+    
+    /* Neutral System */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+    --card-hover: 210 40% 98%;
+    
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    
+    --accent: 210 40% 96%;
+    --accent-foreground: 215 25% 15%;
+    
+    /* Status Colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* Interface */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 45%;
+    --radius: 0.75rem;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 45%), hsl(142 76% 36%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 40% 98%));
+    --gradient-accent: linear-gradient(90deg, hsl(217 91% 45% / 0.1), hsl(142 76% 36% / 0.1));
+    
+    /* Shadows */
+    --shadow-card: 0 4px 6px -1px hsl(217 91% 45% / 0.1), 0 2px 4px -1px hsl(217 91% 45% / 0.06);
+    --shadow-elevated: 0 10px 25px -3px hsl(217 91% 45% / 0.1), 0 4px 6px -2px hsl(217 91% 45% / 0.05);
+    --shadow-floating: 0 20px 25px -5px hsl(217 91% 45% / 0.1), 0 10px 10px -5px hsl(217 91% 45% / 0.04);
+    
+    /* Transitions */
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-gentle: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme for Document Express */
+    --background: 215 28% 8%;
+    --foreground: 210 40% 95%;
+    
+    /* KMRL Brand Colors - Dark */
+    --metro-blue: 217 91% 60%;
+    --metro-blue-light: 217 91% 70%;
+    --metro-green: 142 76% 50%;
+    --metro-green-light: 142 76% 60%;
+    
+    --primary: 217 91% 60%;
+    --primary-foreground: 215 28% 8%;
+    --primary-hover: 217 91% 55%;
+    
+    --secondary: 142 76% 50%;
+    --secondary-foreground: 215 28% 8%;
+    --secondary-hover: 142 76% 45%;
+    
+    --card: 215 28% 12%;
+    --card-foreground: 210 40% 95%;
+    --card-hover: 215 28% 15%;
+    
+    --muted: 215 28% 15%;
+    --muted-foreground: 215 16% 65%;
+    
+    --accent: 215 28% 15%;
+    --accent-foreground: 210 40% 95%;
+    
+    --border: 215 28% 18%;
+    --input: 215 28% 18%;
+    --ring: 217 91% 60%;
+    
+    /* Dark gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 60%), hsl(142 76% 50%));
+    --gradient-card: linear-gradient(145deg, hsl(215 28% 12%), hsl(215 28% 15%));
+    --gradient-accent: linear-gradient(90deg, hsl(217 91% 60% / 0.1), hsl(142 76% 50% / 0.1));
+    
+    --shadow-card: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -1px hsl(0 0% 0% / 0.2);
+    --shadow-elevated: 0 10px 25px -3px hsl(0 0% 0% / 0.4), 0 4px 6px -2px hsl(0 0% 0% / 0.3);
+    --shadow-floating: 0 20px 25px -5px hsl(0 0% 0% / 0.5), 0 10px 10px -5px hsl(0 0% 0% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+@layer components {
+  /* Hero gradient background */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  /* Card with elevated shadow */
+  .card-elevated {
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  /* Status indicators */
+  .status-success {
+    @apply bg-success text-success-foreground;
+  }
+  
+  .status-warning {
+    @apply bg-warning text-warning-foreground;
+  }
+  
+  .status-error {
+    @apply bg-destructive text-destructive-foreground;
+  }
+  
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fade-in 0.6s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slide-up 0.8s ease-out;
+  }
+  
+  .animate-scale-in {
+    animation: scale-in 0.4s ease-out;
+  }
+}
+
+@layer utilities {
+  .transition-colors-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  
+  .shadow-floating {
+    box-shadow: var(--shadow-floating);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
